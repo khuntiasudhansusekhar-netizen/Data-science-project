@@ -1,0 +1,10 @@
+from datetime import datetime
+now = datetime.now()
+print("current date:",now.date())
+print("current time:",now.time())
+print("current year:",now.year)
+print("current month:",now.month)
+print("current day:",now.day)
+print("Hour:", now.hour)
+print("Minute:", now.minute)
+print("Second:", now.second)
